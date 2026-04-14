@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="120" height="120" rx="24" ry="24" />
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="120" height="120" rx="24" ry="24" fill="#ffffff" />
+  <image
+    href="/appicon.png"
+    x="0"
+    y="0"
+    width="120"
+    height="120"
+    clip-path="url(#clip)"
+    preserveAspectRatio="xMidYMid slice"
+  />
+</svg>
